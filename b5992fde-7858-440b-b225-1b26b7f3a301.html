@@ -1,0 +1,489 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Андрей Мастеров - Премиальная Парикмахерская | Стрижки, Массаж, Уход за Бородой</title>
+    <meta name="description" content="Профессиональная парикмахерская Андрея Мастерова. Мужские стрижки, массаж, чистка лица, уход за бородой. 15+ лет опыта. Записаться онлайн.">
+    <meta name="keywords" content="парикмахер, мужские стрижки, массаж, борода, чистка лица, барбершоп, Москва">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#D4AF37',
+                        'dark-gray': '#1A1A1A',
+                        'darker': '#0A0A0A',
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .parallax {
+            transform: translateY(var(--scroll-y, 0));
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(26,26,26,0.6) 100%);
+        }
+    </style>
+</head>
+<body class="bg-darker text-white font-inter overflow-x-hidden">
+
+    <!-- @COMPONENT: Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-sm transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-gold">Андрей Мастеров</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-gold transition-colors">Главная</a>
+                    <a href="#about" class="hover:text-gold transition-colors">О мне</a>
+                    <a href="#services" class="hover:text-gold transition-colors">Услуги</a>
+                    <a href="#gallery" class="hover:text-gold transition-colors">Галерея</a>
+                    <a href="#contact" class="hover:text-gold transition-colors">Контакты</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Professional barber working in modern barbershop with dramatic lighting -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" alt="Professional barber at work" class="w-full h-full object-cover parallax" />
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 text-center max-w-4xl mx-auto px-6">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 scroll-reveal">
+                Андрей Мастеров
+                <span class="block text-gold text-3xl md:text-4xl font-light mt-2">Премиальная Парикмахерская</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 scroll-reveal">15+ лет опыта • Индивидуальный подход • Премиальное качество</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center scroll-reveal">
+                <button class="bg-gold text-black px-8 py-4 rounded-lg font-semibold hover:bg-yellow-500 transition-all transform hover:scale-105">
+                    Записаться на услугу
+                </button>
+                <button class="border-2 border-gold text-gold px-8 py-4 rounded-lg font-semibold hover:bg-gold hover:text-black transition-all">
+                    Посмотреть работы
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 bg-dark-gray">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="scroll-reveal">
+                    <h2 class="text-4xl font-bold mb-6">О мастере</h2>
+                    <p class="text-lg text-gray-300 mb-6">
+                        Андрей Мастеров — сертифицированный парикмахер-стилист с 15-летним опытом работы в индустрии красоты. Специализируется на создании индивидуального образа для каждого клиента.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-gold text-xl mr-4"></i>
+                            <span>Сертифицированный мастер международного уровня</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-gold text-xl mr-4"></i>
+                            <span>Более 5000 довольных клиентов</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-star text-gold text-xl mr-4"></i>
+                            <span>Постоянное обучение новым техникам</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-heart text-gold text-xl mr-4"></i>
+                            <span>Индивидуальный подход к каждому клиенту</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-reveal">
+                    <!-- Portrait of professional barber in his modern workspace -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Андрей Мастеров - профессиональный парикмахер" class="rounded-lg shadow-2xl w-full" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Services Section -->
+    <section id="services" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl font-bold mb-4">Наши услуги</h2>
+                <p class="text-xl text-gray-300">Профессиональные услуги для современных мужчин</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="bg-dark-gray rounded-lg p-8 hover:transform hover:scale-105 transition-all scroll-reveal">
+                    <i class="fas fa-cut text-gold text-3xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-4">Мужские стрижки</h3>
+                    <p class="text-gray-300 mb-4">Классические и современные стрижки с учетом формы лица и стиля жизни</p>
+                    <span class="text-gold font-bold text-xl">от 2000 ₽</span>
+                </div>
+                
+                <div class="bg-dark-gray rounded-lg p-8 hover:transform hover:scale-105 transition-all scroll-reveal">
+                    <i class="fas fa-spa text-gold text-3xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-4">Расслабляющий массаж</h3>
+                    <p class="text-gray-300 mb-4">Массаж головы и воротниковой зоны для полного расслабления</p>
+                    <span class="text-gold font-bold text-xl">от 1500 ₽</span>
+                </div>
+                
+                <div class="bg-dark-gray rounded-lg p-8 hover:transform hover:scale-105 transition-all scroll-reveal">
+                    <i class="fas fa-user-tie text-gold text-3xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-4">Чистка лица</h3>
+                    <p class="text-gray-300 mb-4">Глубокая очистка и уход за кожей лица для мужчин</p>
+                    <span class="text-gold font-bold text-xl">от 3000 ₽</span>
+                </div>
+                
+                <div class="bg-dark-gray rounded-lg p-8 hover:transform hover:scale-105 transition-all scroll-reveal">
+                    <i class="fas fa-crown text-gold text-3xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-4">Уход за бородой</h3>
+                    <p class="text-gray-300 mb-4">Стрижка, моделирование и уход за бородой и усами</p>
+                    <span class="text-gold font-bold text-xl">от 1800 ₽</span>
+                </div>
+                
+                <div class="bg-dark-gray rounded-lg p-8 hover:transform hover:scale-105 transition-all scroll-reveal">
+                    <i class="fas fa-scissors text-gold text-3xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-4">Мужской маникюр</h3>
+                    <p class="text-gray-300 mb-4">Профессиональный уход за руками и ногтями</p>
+                    <span class="text-gold font-bold text-xl">от 1200 ₽</span>
+                </div>
+            </div>
+
+            <!-- Package Deal -->
+            <div class="bg-gradient-to-r from-gold to-yellow-500 rounded-lg p-8 text-center scroll-reveal">
+                <h3 class="text-3xl font-bold text-black mb-4">Комплексный пакет "Gentleman"</h3>
+                <p class="text-black text-lg mb-6">Стрижка + Уход за бородой + Чистка лица + Массаж</p>
+                <div class="flex justify-center items-center space-x-4">
+                    <span class="text-2xl text-black line-through">8300 ₽</span>
+                    <span class="text-4xl font-bold text-black">6500 ₽</span>
+                    <span class="bg-black text-gold px-3 py-1 rounded-full text-sm font-bold">-22%</span>
+                </div>
+                <button class="bg-black text-gold px-8 py-3 rounded-lg font-bold mt-6 hover:bg-gray-800 transition-all">
+                    Записаться на пакет
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Services Section -->
+
+    <!-- @COMPONENT: Gallery Section 1 -->
+    <section class="py-20 bg-dark-gray">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 scroll-reveal">Галерея работ</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Modern men's haircut showcase -->
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600" alt="Современная мужская стрижка" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+                <!-- Professional beard grooming result -->
+                <img src="https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600" alt="Профессиональная стрижка бороды" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+                <!-- Classic men's haircut styling -->
+                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600" alt="Классическая мужская стрижка" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Gallery Section 1 -->
+
+    <!-- @COMPONENT: Barbershop Interior -->
+    <section class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 scroll-reveal">Наш салон</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Luxury barbershop interior with modern equipment -->
+                <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Роскошный интерьер барбершопа" class="rounded-lg shadow-lg scroll-reveal" />
+                <!-- Professional barbershop setup with vintage styling -->
+                <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Профессиональное оборудование барбершопа" class="rounded-lg shadow-lg scroll-reveal" />
+                <!-- Modern barber chair in elegant setting -->
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Современное кресло барбера" class="rounded-lg shadow-lg scroll-reveal" />
+                <!-- Professional barber tools and workspace -->
+                <img src="https://pixabay.com/get/gd78345d7928558bb64ac2d75e46e4cc81b9e5ccb7ee1abbeac8ce748ccf54abcfc5baf443f9a0df9a9b20b8abd26fc0e05d527fa7c91d79a191c3500a0fb7ec3_1280.jpg" alt="Профессиональные инструменты барбера" class="rounded-lg shadow-lg scroll-reveal" />
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Barbershop Interior -->
+
+    <!-- @COMPONENT: Process Section -->
+    <section class="py-20 bg-dark-gray">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 scroll-reveal">Как проходит процедура</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center scroll-reveal">
+                    <div class="bg-gold text-black rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="text-xl font-bold mb-4">Консультация</h3>
+                    <p class="text-gray-300">Обсуждаем ваши пожелания и подбираем подходящий стиль</p>
+                </div>
+                <div class="text-center scroll-reveal">
+                    <div class="bg-gold text-black rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="text-xl font-bold mb-4">Подготовка</h3>
+                    <p class="text-gray-300">Мытье головы с использованием премиальной косметики</p>
+                </div>
+                <div class="text-center scroll-reveal">
+                    <div class="bg-gold text-black rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="text-xl font-bold mb-4">Стрижка</h3>
+                    <p class="text-gray-300">Создание идеальной формы с учетом ваших особенностей</p>
+                </div>
+                <div class="text-center scroll-reveal">
+                    <div class="bg-gold text-black rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+                    <h3 class="text-xl font-bold mb-4">Финиш</h3>
+                    <p class="text-gray-300">Укладка и финальное оформление вашего образа</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Process Section -->
+
+    <!-- @COMPONENT: Treatment Gallery -->
+    <section class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 scroll-reveal">Процедуры ухода</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Professional face cleaning treatment for men -->
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Чистка лица для мужчин" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+                <!-- Relaxing head massage therapy session -->
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Расслабляющий массаж головы" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+                <!-- Professional beard care and grooming -->
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Профессиональный уход за бородой" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+                <!-- Gentle skincare treatment for men -->
+                <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=500" alt="Деликатный уход за кожей" class="rounded-lg shadow-lg hover:transform hover:scale-105 transition-all scroll-reveal" />
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Treatment Gallery -->
+
+    <!-- @COMPONENT: Booking Section -->
+    <section id="booking" class="py-20 bg-dark-gray">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-8 scroll-reveal">Записаться на услугу</h2>
+                <p class="text-xl text-gray-300 text-center mb-12 scroll-reveal">Выберите удобное время и получите персональную консультацию</p>
+                
+                <div class="bg-black rounded-lg p-8 scroll-reveal">
+                    <form class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gold font-semibold mb-2">Имя</label>
+                            <input type="text" class="w-full bg-dark-gray border border-gold rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gold" placeholder="Ваше имя">
+                        </div>
+                        <div>
+                            <label class="block text-gold font-semibold mb-2">Телефон</label>
+                            <input type="tel" class="w-full bg-dark-gray border border-gold rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gold" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div>
+                            <label class="block text-gold font-semibold mb-2">Услуга</label>
+                            <select class="w-full bg-dark-gray border border-gold rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gold">
+                                <option>Мужская стрижка</option>
+                                <option>Уход за бородой</option>
+                                <option>Чистка лица</option>
+                                <option>Массаж</option>
+                                <option>Комплексный пакет</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gold font-semibold mb-2">Дата</label>
+                            <input type="date" class="w-full bg-dark-gray border border-gold rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gold">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-gold font-semibold mb-2">Комментарий</label>
+                            <textarea class="w-full bg-dark-gray border border-gold rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-gold h-24" placeholder="Дополнительные пожелания"></textarea>
+                        </div>
+                        <div class="md:col-span-2">
+                            <button type="submit" class="w-full bg-gold text-black py-4 rounded-lg font-bold text-lg hover:bg-yellow-500 transition-all">
+                                Отправить заявку
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Booking Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 scroll-reveal">Контакты</h2>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="scroll-reveal">
+                    <h3 class="text-2xl font-bold mb-8">Как нас найти</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-gold text-xl mr-4 mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Адрес</p>
+                                <p class="text-gray-300">г. Москва, ул. Тверская, д. 15, стр. 1</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone text-gold text-xl mr-4 mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Телефон</p>
+                                <p class="text-gray-300">+7 (495) 123-45-67</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-clock text-gold text-xl mr-4 mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Время работы</p>
+                                <p class="text-gray-300">Пн-Пт: 10:00 - 21:00</p>
+                                <p class="text-gray-300">Сб-Вс: 11:00 - 19:00</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-gold text-xl mr-4 mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Email</p>
+                                <p class="text-gray-300">info@masterov-barber.ru</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-xl font-bold mb-4">Социальные сети</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-dark-gray p-3 rounded-lg hover:bg-gold hover:text-black transition-all">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-dark-gray p-3 rounded-lg hover:bg-gold hover:text-black transition-all">
+                                <i class="fab fa-telegram text-xl"></i>
+                            </a>
+                            <a href="#" class="bg-dark-gray p-3 rounded-lg hover:bg-gold hover:text-black transition-all">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="scroll-reveal">
+                    <!-- Modern barbershop storefront exterior -->
+                    <img src="https://pixabay.com/get/gaf81bd5c0eb32e036feb786271623725106124421a3c76e58059fbdce0806927cb07c67c0430896ac2c841aab7149ec460a5e80e16f63f7e8f62b9247a5bb7fc_1280.jpg" alt="Фасад барбершопа" class="rounded-lg shadow-lg w-full" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-darker py-12 border-t border-dark-gray">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-gold mb-4">Андрей Мастеров</h3>
+                    <p class="text-gray-400">Премиальная парикмахерская для современных мужчин. Качество и стиль в каждой детали.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Услуги</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-gold transition-colors">Мужские стрижки</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Уход за бородой</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Чистка лица</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Массаж</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Информация</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-gold transition-colors">О нас</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Цены</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Контакты</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Записаться</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Контакты</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>+7 (495) 123-45-67</p>
+                        <p>info@masterov-barber.ru</p>
+                        <p>г. Москва, ул. Тверская, 15</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-dark-gray mt-8 pt-8 text-center text-gray-500">
+                <p>&copy; 2024 Андрей Мастеров. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // Scroll reveal animation
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.scroll-reveal').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Parallax effect
+            let scrollY = 0;
+            window.addEventListener('scroll', () => {
+                scrollY = window.scrollY;
+                document.querySelectorAll('.parallax').forEach(el => {
+                    el.style.setProperty('--scroll-y', `${scrollY * 0.5}px`);
+                });
+            });
+
+            // Navbar background change on scroll
+            window.addEventListener('scroll', () => {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 100) {
+                    navbar.classList.add('bg-black');
+                    navbar.classList.remove('bg-black/90');
+                } else {
+                    navbar.classList.remove('bg-black');
+                    navbar.classList.add('bg-black/90');
+                }
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // TODO: Implement form submission logic
+            // TODO: Add booking system integration
+            // TODO: Connect with payment processing
+            // TODO: Implement contact form functionality
+        })();
+    </script>
+
+</body>
+</html>

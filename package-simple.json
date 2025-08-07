@@ -1,0 +1,19 @@
+{
+  "name": "andrey-masterov-barber",
+  "version": "1.0.0",
+  "description": "Профессиональный сайт парикмахера Андрея Мастерова",
+  "main": "JS/server.js",
+  "scripts": {
+    "start": "node JS/server.js",
+    "dev": "node JS/server.js"
+  },
+  "keywords": ["барбер", "парикмахер", "стрижка", "москва"],
+  "author": "Андрей Мастеров",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
